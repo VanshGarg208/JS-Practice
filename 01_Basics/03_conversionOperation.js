@@ -10,6 +10,7 @@ let booleanIsLoggedaIn = Boolean(isLoggedIn);
 // Converting number to String
 
 let someNum = 33;
+console.log(someNum);
 let stringNum = String(someNum);
 console.log(stringNum);
 console.log(typeof stringNum);
